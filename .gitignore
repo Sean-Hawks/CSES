@@ -1,0 +1,29 @@
+# C++ build outputs
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.out
+*.exe
+*.gch
+
+# Build directories
+build/
+cmake-build-*/
+dist/
+bin/
+lib/
+
+# Editor/OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Local binaries
+main
+hello
+a.out
